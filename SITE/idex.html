@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> - Primos Da roça</title>cu
+    <link rel="stylesheet" href="style.css"><head>
+    <meta charset="UTF-8">
+    </title>
+    
+    <style>body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #00ff62;
+    color: #2dc50e;
+}
+
+header {
+    background-color: #e5ff00; /* Verde oliva */
+    color: rgb(0, 255, 17);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.produto {
+    display: flex;
+    flex-wrap: wrap;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.imagem-mandioca img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    display: block;
+}
+
+.info {
+    padding: 2rem;
+    flex: 1;
+}
+
+.preco {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #33ec04; /* Marrom terra */
+}
+
+.beneficios {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+}
+
+.beneficios li {
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+}
+
+.btn-comprar {
+    display: inline-block;
+    background-color: #25d366; /* Cor do WhatsApp */
+    color: white;
+    text-decoration: none;
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: #128c7e;
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+    color: #fcfffc;
+}
+/* Estilo da Galeria */
+.galeria { text-align: center; margin-top: 30px; }
+.fotos-grid { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+.foto-card { background: #fff; padding: 10px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.foto-card img { border-radius: 5px; width: 200px; height: 150px; object-fit: cover; }
+
+/* Estilo da Tabela */
+table { width: 100%; border-collapse: collapse; margin-top: 20px; background: white; }
+th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+th { background-color: #8b4513; color: white; }
+tr:nth-child(even) { background-color: #f2f2f2; }
+
+/* Efeito de balão flutuante no botão */
+.btn-comprar {
+    animation: bounce 2s infinite;
+}
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+       
+        
+    </style>
+</head>
+
+</head>
+<body>
+    <header>
+        <h1>𝕄𝔸ℕ𝔻𝕀𝕆ℂ𝔸 ℙℝ𝕀𝕄𝕆 𝕃𝕌𝕀ℤ </h1>
+        <p>A melhor mandioca da região, direto para sua mesa.</p>
+    </header>
+
+    <main class="container">
+        <section class="produto">
+            <div class="imagem-mandioca">
+                <!-- Você pode substituir o link abaixo pela foto real da sua mandioca -->
+                <img src="logomandioca.jpg" alt="Mandioca Fresca">
+            </div>
+            <div class="info">
+                <h2>Mandioca Premium da Roça (Macaxeira)</h2>
+                <p class="preco">R$ 7,00<span>/ kg</span></p>
+                <ul class="beneficios">
+                    <li>✅ Descasca fácil</li>
+                    <li>✅ Cozinha rápido e fica macia</li>
+                    <li>✅ qualidade garantida</li>
+                    
+            
+                </ul>
+                <a href="https://wa.me/16992120080?text=Olá Primo, quero 2kg de mandioca!" class="btn-comprar">Pedir pelo WhatsApp</a>
+            </div>
+        </section>
+    </main><section class="galeria">
+    <h3>Nossa Qualidade</h3>
+    <div class="fotos-grid">
+        <div class="foto-card">
+            <img src="mandioca.jpg" alt="Mandioca">
+
+            <p>Colhida hoje</p>
+        </div>
+        <div class="foto-card">
+            <img src="mandiocacozida.jpg" alt="Mandioca cozida">
+            <p>Cozimento rápido</p>
+        </div>
+    </div>
+</section>
+
+
+    <footer>
+        <p>&copy; 2026 Sabor da Terra - Produção Local e Sustentável</p>
+    </footer>
+</body>
+</html>

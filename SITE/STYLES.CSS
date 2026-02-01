@@ -1,0 +1,80 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #28a142;
+    color: #f7760d;
+}
+
+header {
+    background-color: #5d6d31; /* Verde oliva */
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.produto {
+    display: flex;
+    flex-wrap: wrap;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.imagem-mandioca img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    display: block;
+}
+
+.info {
+    padding: 2rem;
+    flex: 1;
+}
+
+.preco {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #8b4513; /* Marrom terra */
+}
+
+.beneficios {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+}
+
+.beneficios li {
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+}
+
+.btn-comprar {
+    display: inline-block;
+    background-color: #25d366; /* Cor do WhatsApp */
+    color: white;
+    text-decoration: none;
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: #128c7e;
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+    color: #6e2525;
+}
